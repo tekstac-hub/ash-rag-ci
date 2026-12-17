@@ -1,0 +1,4 @@
+# Cluster library for ash-rag-cluster (Step 2.1). Install from PyPI on the cluster's Libraries tab.
+pytest==8.3.5
+# Do NOT install ragas as a cluster library. 04_evaluate installs ragas and its LangChain
+# packages itself, with pinned versions that work on Databricks Runtime 15.4 LTS.

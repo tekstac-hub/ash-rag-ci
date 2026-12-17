@@ -1,0 +1,62 @@
+[
+  {
+    "question_id": "Q01",
+    "doc_id": "D1",
+    "question": "Up to what age can children ski for free, and what do they need?",
+    "reference_answer": "Children aged 5 and under ski free with a Kids Free pass, collected in person at a ticket window with the child present and an adult holding a paid ticket."
+  },
+  {
+    "question_id": "Q02",
+    "doc_id": "D1",
+    "question": "I lost my day pass. How much does a replacement cost and where do I get it?",
+    "reference_answer": "A replacement for a lost day pass costs 15 USD. Guest Services in the Base Lodge prints the new card once you show the order confirmation email or receipt."
+  },
+  {
+    "question_id": "Q03",
+    "doc_id": "D2",
+    "question": "What is the youngest age for the ski school's children's programmes?",
+    "reference_answer": "The Snow Cubs programme is for children aged 4 to 6, so the youngest age is 4."
+  },
+  {
+    "question_id": "Q04",
+    "doc_id": "D2",
+    "question": "Can I get a refund if I cancel a private lesson?",
+    "reference_answer": "Yes, a private lesson can be cancelled with a full refund up to 48 hours before the start time; later cancellations are charged in full unless the school cancels."
+  },
+  {
+    "question_id": "Q05",
+    "doc_id": "D3",
+    "question": "What time do I have to return day rental equipment?",
+    "reference_answer": "Day rentals must be returned to the rental shop by 4:30 pm on the same day; late returns are charged an extra day."
+  },
+  {
+    "question_id": "Q06",
+    "doc_id": "D3",
+    "question": "Do I have to pay extra for a helmet when I rent?",
+    "reference_answer": "Helmets are free with every child rental package; adults can add a helmet to any package for 10 USD per day."
+  },
+  {
+    "question_id": "Q07",
+    "doc_id": "D4",
+    "question": "The wind closed most of the lifts on my ski day. What do I get?",
+    "reference_answer": "Under the Lift Guarantee, if fewer than half of the lifts open or they close before 11:00 am, you get a credit voucher for a future day, claimed through the online claim form within 7 days."
+  },
+  {
+    "question_id": "Q08",
+    "doc_id": "D4",
+    "question": "How long does a refund to my card take?",
+    "reference_answer": "Refunds are paid to the original payment method and refunds to cards are processed within 10 business days of approval."
+  },
+  {
+    "question_id": "Q09",
+    "doc_id": "D5",
+    "question": "Can I pay for a season pass in instalments?",
+    "reference_answer": "Yes, season passes can be paid in full or in three instalments by card: one at purchase, then on 1 September and 1 October."
+  },
+  {
+    "question_id": "Q10",
+    "doc_id": "D6",
+    "question": "Where is first aid on the mountain and what number do I call?",
+    "reference_answer": "Call the ski patrol on 555-0199. The main first aid hut is at the top of the Summit Express chairlift, and there is a first aid room in the Base Lodge next to Guest Services."
+  }
+]
